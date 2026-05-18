@@ -1,262 +1,222 @@
-# Election Assistance & Voter Education Platform
+# 🗳️ VoterAssist — Indian Voter Education & Assistance Platform
 
-## Project Overview
-The platform will be an AI-powered voter education and election assistance website designed to help citizens understand the election process, voter eligibility, registration steps, required documents, and voting procedures in a simple and interactive way.
-
-The goal is to:
-- Increase voter awareness
-- Simplify election-related information
-- Reduce confusion during registration and voting
-- Provide AI-based assistance for user queries
-- Improve accessibility for first-time voters
+An interactive, AI-powered voter education platform built specifically for Indian citizens. It guides users through the complete Indian election process, provides voting assistance, and offers multilingual support — all deployed as a fast static site on Netlify.
 
 ---
 
-# 1. Project Vision
+## 🌐 Live Demo
 
-## Problem Statement
-Many citizens, especially first-time voters, do not fully understand:
-- How elections work
-- How to register as a voter
-- Which documents are required
-- How to apply for a voter ID
-- Where and when to vote
-- What steps to follow during elections
-
-This platform aims to solve these problems through guided learning, AI assistance, and interactive tools.
+> **Frontend (Netlify):** https://electionhelp.netlify.app/*
 
 ---
 
-# 2. Core Features
+## 📸 Features Overview
 
-# Feature 1: Election Process Education
-
-## Objective
-Educate users about the complete election process in a simple and visual manner.
-
-## Modules
-
-### 1. Introduction to Elections
-- What is an election?
-- Why voting matters
-- Types of elections
-- Importance of democracy
-
-### 2. Election Workflow
-Step-by-step explanation of:
-1. Election announcement
-2. Candidate nomination
-3. Campaigning
-4. Voting day
-5. Vote counting
-6. Result declaration
-
-### 3. Interactive Learning
-- Animated election timeline
-- Infographics
-- Interactive flowcharts
-- Quiz-based learning
-- Short educational videos
-
-### 4. Simplified Explanations
-- Easy language support
-- Multilingual explanations
-- Beginner-friendly UI
-
----
-
-# Feature 2: Voting Education System
-
-## Objective
-Guide users on how to vote and prepare for elections.
-
-## Modules
-
-### A. Eligibility Checker
-Users can check:
-- Minimum age requirement
-- Citizenship requirement
-- Regional eligibility
-
-### B. Required Documents Section
-Educational page explaining:
-- Aadhaar Card
-- PAN Card
-- Passport
-- Driving License
-- Utility Bills
-- Address Proof
-- Age Proof
-
-## Suggested UI Components
-- Document cards
-- Example images
-- Verification checklist
-- Downloadable guide
-
-### C. Voter ID Application Guide
-Step-by-step instructions for:
-1. Registering as a voter
-2. Filling application forms
-3. Uploading documents
-4. Tracking application status
-5. Receiving voter ID
-
-## Additional Features
-- Embedded tutorial videos
-- AI-guided form assistance
-- FAQ section
-- Error prevention tips
-
-### D. Voting Day Guidance
-Explain:
-- How to find polling booths
-- What to carry on voting day
-- How EVM/VVPAT works
-- Voting procedure inside the booth
-- Safety and security measures
-
----
-
-# Feature 3: AI Assistant Integration
-
-## Objective
-Provide instant AI-powered support for election-related queries.
-
-## AI Capabilities
-
-### 1. Conversational Assistance
-Users can ask:
-- How to apply for voter ID
-- Required documents
-- Election dates
-- Voting steps
-- Eligibility questions
-
-### 2. Personalized Guidance
-AI can:
-- Recommend next steps
-- Explain processes step-by-step
-- Suggest missing documents
-- Provide reminders
-
-### 3. Multilingual AI Support
-Support multiple languages such as:
-- English
-- Hindi
-- Regional languages
-
-### 4. Voice-Based Assistance
-Optional voice chatbot for:
-- Elderly users
-- Visually impaired users
-- Low-literacy users
-
-### 5. Smart FAQ System
-AI-generated dynamic FAQs based on user searches.
-
----
-
-# 3. Suggested Website Pages
-
-| Page | Purpose |
+| Feature | Description |
 |---|---|
-| Home Page | Introduction and quick navigation |
-| About Elections | Educational content |
-| Voting Guide | Step-by-step voting process |
-| Voter ID Assistance | Registration and document guide |
-| AI Assistant | Interactive chatbot support |
-| FAQ Page | Common election questions |
-| Contact & Support | User support system |
+| 🏠 **Home Page** | Introduction to the platform with quick navigation |
+| 📚 **About Elections** | Explanation of the Indian election system with ECI links |
+| 🗳️ **Voting Guide** | Eligibility checker, voting day guidance, pictured booth walkthrough |
+| 🪪 **Voter ID Assistance** | Step-by-step Form 6 registration guide with document checklist |
+| 🇮🇳 **National Elections** | Full Lok Sabha process from nomination to PM appointment |
+| 🏛️ **State Elections** | Vidhan Sabha process from nomination to Chief Minister appointment |
+| 🏘️ **Local Body Elections** | Panchayat & Municipality process at grassroots level |
+| 🤖 **Smart Assistant** | Decision tree chatbot + FAQ accordion + ECI 1950 helpline |
+| 🌐 **Language Switcher** | 9 Indian languages via Google Translate (custom UI, no branding) |
 
 ---
 
-# 4. Website Architecture
+## 🧠 Smart Assistant (No API Required)
 
-| Page | Purpose |
+The floating **Voter Assistant** widget in the bottom-right corner provides guided help without any backend or API key:
+
+### 🔀 Decision Tree Guide
+Navigate through 5 main topic flows:
+- 📋 **Voter Registration** — How to register, required documents, check status
+- 🗳️ **Voting Day Help** — Find polling booth, what to carry, EVM/VVPAT guide
+- 🪪 **Voter ID Issues** — New application, corrections, lost EPIC card
+- 📚 **Election Information** — Types of elections, how PM is elected, Model Code of Conduct
+- 📞 **ECI Helpline** — Tap-to-call 1950 button
+
+### ❓ FAQ Accordion
+6 common voter questions with animated expandable answers.
+
+### 📞 ECI Helpline 1950
+- Tap-to-call **1950** button always visible in the widget footer
+- Instant call from any mobile device
+
+---
+
+## 🌍 Language Support
+
+The platform supports **9 Indian languages** via a custom language switcher in the navbar:
+
+| Language | Native Script |
 |---|---|
-| Home Page | Introduction and quick navigation |
-| About Elections | Educational content |
-| Voting Guide | Step-by-step voting process |
-| Voter ID Assistance | Registration and document guide |
-| AI Assistant | Interactive chatbot support |
-| Polling Booth Locator | Search polling stations |
-| Election Updates | News and announcements |
-| Dashboard | Personalized user panel |
-| FAQ Page | Common election questions |
-| Contact & Support | User support system |
+| English | English |
+| Hindi | हिन्दी |
+| Bengali | বাংলা |
+| Tamil | தமிழ் |
+| Telugu | తెలుగు |
+| Marathi | मराठी |
+| Gujarati | ગુજરાતી |
+| Kannada | ಕನ್ನಡ |
+| Punjabi | ਪੰਜਾਬੀ |
 
 ---
 
-# 5. Website Architecture
+## 🗂️ Project Structure
 
-```text
-Frontend (React / Next.js)
-        |
-        |
-Backend API (Node.js / Express)
-        |
-------------------------------------------------
-|               |               |               |
-Authentication  AI System      Database       External APIs
-|               |               |               |
-JWT/Auth0       LLM API         MongoDB        Election APIs
-                NLP Engine      PostgreSQL     Maps API
+```
+election/
+├── frontend/               # Next.js 15 App (Deployed on Netlify)
+│   ├── src/
+│   │   ├── app/
+│   │   │   ├── page.tsx              # Home Page
+│   │   │   ├── about/page.tsx        # About Indian Elections
+│   │   │   ├── voting-guide/page.tsx # Voting Guide + Pictured Walkthrough
+│   │   │   ├── voter-id/page.tsx     # Voter ID Assistance
+│   │   │   └── elections/
+│   │   │       ├── national/page.tsx # Lok Sabha + PM Appointment
+│   │   │       ├── state/page.tsx    # Vidhan Sabha + CM Appointment
+│   │   │       └── local/page.tsx    # Panchayat & Municipality
+│   │   ├── components/
+│   │   │   ├── SmartAssistant.tsx    # Decision Tree + FAQ + Helpline widget
+│   │   │   └── LanguageSwitcher.tsx  # 9-language custom dropdown
+│   │   └── app/globals.css           # Global styles + Google Translate overrides
+│   ├── public/
+│   │   ├── queue_at_polling_booth.png
+│   │   ├── polling_officer.png
+│   │   └── evm_machine.png
+│   ├── next.config.ts                # output: 'export' for Netlify static deploy
+│   └── package.json
+├── backend/                # Express.js API (optional, for local development)
+│   ├── server.js
+│   ├── routes/
+│   │   ├── ai.js
+│   │   └── election.js
+│   ├── controllers/
+│   │   └── chatController.js
+│   ├── models/
+│   │   ├── User.js
+│   │   └── FAQ.js
+│   └── package.json
+├── netlify.toml            # Netlify build configuration
+└── .gitignore
 ```
 
 ---
 
-# 6. Recommended Tech Stack
+## 🛠️ Tech Stack
 
-## Frontend
-- React.js
-- Next.js
-- Tailwind CSS
-- Framer Motion
+### Frontend
+| Technology | Purpose |
+|---|---|
+| **Next.js 15** | React framework with App Router |
+| **Tailwind CSS 4** | Utility-first styling |
+| **Framer Motion** | Smooth animations |
+| **Lucide React** | Icon library |
+| **Google Translate API** | Multilingual support |
 
-## Backend
-- Node.js
-- Express.js
-
-## Database
-- MongoDB
-or
-- PostgreSQL
-
-## AI Integration
-- OpenAI API
-- Gemini API
-- LangChain
-
-## Authentication
-- JWT
-- Firebase Auth
-- OAuth
-
-## Deployment
-- Vercel
-- Render
-- AWS
+### Backend *(local only)*
+| Technology | Purpose |
+|---|---|
+| **Node.js + Express** | REST API server |
+| **Mongoose** | MongoDB ODM |
+| **@google/genai** | Gemini 2.5 Flash AI |
+| **dotenv** | Environment variable management |
 
 ---
 
-# 7. AI Workflow
+## 🚀 Getting Started (Local Development)
 
-```text
-User Question
-      ↓
-Frontend Chat Interface
-      ↓
-Backend API
-      ↓
-AI Model Processing
-      ↓
-Knowledge Base + Election Data
-      ↓
-Generated Response
-      ↓
-Displayed to User
+### Prerequisites
+- Node.js 18+
+- npm
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/Aditya955511/voter.git
+cd voter
 ```
+
+### 2. Run the Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
+Frontend runs at: **http://localhost:3000**
+
+### 3. Run the Backend *(optional)*
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside `backend/`:
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
+PORT=5000
+```
+
+Then start the server:
+```bash
+npm run dev
+```
+Backend runs at: **http://localhost:5000**
+
+---
+
+## 🌐 Deployment (Netlify)
+
+This project is configured for **static export** on Netlify.
+
+### `netlify.toml`
+```toml
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "out"
+```
+
+### Steps
+1. Push to GitHub
+2. Connect the repo on [netlify.com](https://netlify.com)
+3. Netlify will auto-detect the `netlify.toml` and deploy
+
+> The frontend has **zero runtime server dependency** — it works fully as a static site.
+
+---
+
+## 🔗 Official ECI Links Used
+
+| Resource | URL |
+|---|---|
+| Election Commission of India | https://eci.gov.in/ |
+| Voters' Services Portal | https://voters.eci.gov.in/ |
+| Electoral Roll Search | https://electoralsearch.eci.gov.in/ |
+| ECI Voter Helpline | 1950 (Toll Free) |
+
+---
+
+## 📄 Pages & Routes
+
+| Route | Page |
+|---|---|
+| `/` | Home |
+| `/about` | About Indian Elections |
+| `/voting-guide` | Voting Guide |
+| `/voter-id` | Voter ID Assistance |
+| `/elections/national` | National Elections (Lok Sabha) |
+| `/elections/state` | State Elections (Vidhan Sabha) |
+| `/elections/local` | Local Body Elections |
+
+---
+
+## 🙌 Contributing
+
+Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
 
 ---
 
